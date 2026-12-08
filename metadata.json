@@ -1,0 +1,8 @@
+{
+  "name": "Remix لمسة مصمم",
+  "description": "منصة لمسة مصمم لإدارة التصميم والإعلان والبرمجة والمتاجر والعملاء بتخصيص الهوية التجارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
